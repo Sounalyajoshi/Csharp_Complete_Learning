@@ -1,7 +1,6 @@
-﻿using System;
 
+using System;
 using Csharp_Complete_Learning;
-
 
 namespace Day02
 {
@@ -10,6 +9,7 @@ namespace Day02
         static void Main(string[] args)
         {
             Day2.Run();
+
             Console.WriteLine("======================================");
 
             Conversion.Test();
@@ -17,8 +17,6 @@ namespace Day02
             Console.WriteLine("======================================");
 
             ReadlineMethod.Run1();
-
         }
     }
 }
-
